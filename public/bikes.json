@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "name": "Yamaha R1",
+        "description": "High-performance supersport bike.\nIdeal for racing and speed enthusiasts.",
+        "price": 17300,
+        "type": "sports",
+        "features": [
+            "998cc engine",
+            "200 HP",
+            "ABS brakes",
+            "Digital dashboard"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 2,
+        "name": "KTM Duke 390",
+        "description": "Lightweight naked sports bike.\nPerfect for city rides and beginners.",
+        "price": 5500,
+        "type": "sports",
+        "features": [
+            "373cc engine",
+            "Single cylinder",
+            "LED lights",
+            "TFT display"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 3,
+        "name": "Harley Davidson Iron 883",
+        "description": "Classic cruiser bike.\nGreat for long highway rides.",
+        "price": 9999,
+        "type": "cruiser",
+        "features": [
+            "883cc engine",
+            "Cruiser style",
+            "Low seat height",
+            "ABS brakes"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 4,
+        "name": "Honda CB650R",
+        "description": "Modern standard bike.\nCombines style, comfort, and performance.",
+        "price": 9000,
+        "type": "standard",
+        "features": [
+            "649cc engine",
+            "Neo-retro design",
+            "LED lights",
+            "TFT display"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 5,
+        "name": "BMW S1000RR",
+        "description": "Top-end superbike.\nDesigned for speed and track performance.",
+        "price": 16995,
+        "type": "sports",
+        "features": [
+            "999cc engine",
+            "205 HP",
+            "Dynamic traction control",
+            "Quickshifter"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 6,
+        "name": "Royal Enfield Meteor 350",
+        "description": "Comfortable cruiser for city and highway.\nRetro styling with modern tech.",
+        "price": 4500,
+        "type": "cruiser",
+        "features": [
+            "350cc engine",
+            "Long seat",
+            "Bluetooth connectivity",
+            "LED lighting"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 7,
+        "name": "Kawasaki Ninja 650",
+        "description": "Sporty middleweight bike.\nGreat balance of speed and comfort.",
+        "price": 7800,
+        "type": "sports",
+        "features": [
+            "649cc parallel-twin",
+            "ABS brakes",
+            "Digital dashboard",
+            "LED lights"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 8,
+        "name": "Suzuki V-Strom 650",
+        "description": "Adventure touring bike.\nComfortable for long-distance rides.",
+        "price": 8400,
+        "type": "adventure",
+        "features": [
+            "645cc engine",
+            "ABS brakes",
+            "Windshield",
+            "Comfort seat"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 9,
+        "name": "Zero SR/F",
+        "description": "Electric street bike.\nHigh performance with zero emissions.",
+        "price": 19995,
+        "type": "electric",
+        "features": [
+            "Electric motor",
+            "200-mile range",
+            "Regenerative braking",
+            "TFT display"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    },
+    {
+        "id": 10,
+        "name": "Triumph Street Triple RS",
+        "description": "Naked sports bike with premium features.\nPerfect for city and highway rides.",
+        "price": 12000,
+        "type": "sports",
+        "features": [
+            "765cc engine",
+            "ABS & traction control",
+            "Ride modes",
+            "Full LED lights"
+        ],
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY24y2hRrmjahjY9WaogJWy0OIRuu8REZzHA&s"
+    }
+]
