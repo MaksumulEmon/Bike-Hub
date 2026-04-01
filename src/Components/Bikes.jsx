@@ -1,8 +1,8 @@
-import React, { use} from 'react';
+import React, { use } from 'react';
 import { FcCheckmark } from 'react-icons/fc';
 import Bikescard from './Bikescard';
 
-const Bikes = ({ bikesPromise }) => {
+const Bikes = ({ bikesPromise ,carts,setCarts}) => {
     const bikes = use(bikesPromise)
 
 
@@ -15,9 +15,10 @@ const Bikes = ({ bikesPromise }) => {
             </div>
 
             <div className='grid grid-cols-1 lg:grid-cols-3 gap-4 '>
-                {bikes.map(bike => (
-                    <Bikescard bike={bike}></Bikescard>
-                ))}
+                {bikes.map(bike => (<div key={bike.id} className="border-2 rounded-xl p-4 ">
+
+                    <Bikescard bike={bike} carts={carts} setCarts={setCarts}></Bikescard>
+                </div>))}
             </div>
 
         </div>

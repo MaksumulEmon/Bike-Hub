@@ -2,16 +2,18 @@ import React, { useState } from 'react';
 import { FcCheckmark } from 'react-icons/fc';
 
 
-const Bikescard = ({ bike }) => {
+const Bikescard = ({ bike, carts,setCarts }) => {
 
     const [isOrder, setOrder] = useState(false);
 
     const handelOrder = () => {
         setOrder(true);
+        setCarts([...carts,bike])
+        // console.log(bike);
     }
     return (
-        <div className='border-2 rounded-xl p-4 space-y-3'>
-            <div className='flex justify-between'>
+        <div className='space-y-3'>
+            <div key={bike.id} className='flex justify-between'>
 
                 <img src={bike.image} alt="#" className='h-20 w-20' />
                 {
