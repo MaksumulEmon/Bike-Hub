@@ -8,6 +8,11 @@ const Bikescard = ({ bike, carts,setCarts }) => {
 
     const handelOrder = () => {
         setOrder(true);
+        const isFound = carts.find((item) => item.id === bike.id )
+         if(isFound){
+            alert("Hello Allraedy")
+            return
+         }
         setCarts([...carts,bike])
         // console.log(bike);
     }
